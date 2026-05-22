@@ -21,6 +21,7 @@ import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.navigationBarsPadding
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
@@ -130,7 +131,8 @@ fun HomeScreen(
                     tonalElevation = 0.dp,
                     modifier = Modifier
                         .fillMaxWidth()
-                        .height(80.dp)
+                        .navigationBarsPadding()
+                        .height(68.dp)
                 ) {
                     NavigationBarItem(
                         selected = uiState.currentTab == HomeTab.CURRENT,
@@ -138,10 +140,11 @@ fun HomeScreen(
                         icon = {
                             Icon(
                                 imageVector = Icons.Default.Home,
-                                contentDescription = "Current Weather"
+                                contentDescription = "Current Weather",
+                                modifier = Modifier.size(20.dp)
                             )
                         },
-                        label = { Text("Current", fontSize = 12.sp) },
+                        label = { Text("Current", fontSize = 11.sp) },
                         colors = NavigationBarItemDefaults.colors(
                             selectedIconColor = ElectricCyan,
                             selectedTextColor = ElectricCyan,
@@ -156,10 +159,11 @@ fun HomeScreen(
                         icon = {
                             Icon(
                                 imageVector = Icons.Default.List,
-                                contentDescription = "Weather History"
+                                contentDescription = "Weather History",
+                                modifier = Modifier.size(20.dp)
                             )
                         },
-                        label = { Text("History", fontSize = 12.sp) },
+                        label = { Text("History", fontSize = 11.sp) },
                         colors = NavigationBarItemDefaults.colors(
                             selectedIconColor = ElectricCyan,
                             selectedTextColor = ElectricCyan,
@@ -189,7 +193,7 @@ fun HomeScreen(
                 ) {
                     Column {
                         Text(
-                            text = "Weather Intelligence",
+                            text = "Weather Reports",
                             color = TextPrimary,
                             fontSize = 20.sp,
                             fontWeight = FontWeight.Bold

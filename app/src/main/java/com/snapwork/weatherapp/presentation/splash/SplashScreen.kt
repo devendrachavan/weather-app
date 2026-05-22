@@ -155,17 +155,6 @@ fun SplashScreen(
                 letterSpacing = 4.sp,
                 modifier = Modifier.alpha(alpha.value)
             )
-            
-            Spacer(modifier = Modifier.height(8.dp))
-            
-            Text(
-                text = "Next-gen Weather Intelligence",
-                color = TextSecondary,
-                fontSize = 14.sp,
-                fontWeight = FontWeight.Light,
-                letterSpacing = 1.sp,
-                modifier = Modifier.alpha(alpha.value)
-            )
         }
     }
 }
