@@ -1,4 +1,4 @@
-# Weather App - SkyCast Refactored
+# Weather App
 
 A simple Android Weather app built with Kotlin using MVVM and Clean Architecture, Coroutines, StateFlow, Room, and Retrofit.
 
